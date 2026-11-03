@@ -1,7 +1,7 @@
-# Lintao Song — personal website
+# Lintao Song — website draft
 
-Live site: https://zhengdaqian666.github.io/
+This repository is private. GitHub Pages is unpublished while the site is being revised.
 
-This public GitHub Pages repository hosts a static academic portfolio. The visitor map reads aggregated country and region counts from a separate Cloudflare Worker at https://lintao-song-research.scalyknoll4.chatgpt.site/. The Worker does not store visitor IP addresses.
+The static site files are in the repository root. The visitor map depends on a separate, currently private Cloudflare Worker. When publishing again, enable public access to that Worker so the map can record visits.
 
-The map uses [Natural Earth](https://www.naturalearthdata.com/) 1:110m country boundaries (public domain).
+Map boundaries use [Natural Earth](https://www.naturalearthdata.com/) 1:110m country data (public domain).
